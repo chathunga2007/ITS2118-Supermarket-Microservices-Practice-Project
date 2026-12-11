@@ -1,5 +1,6 @@
 package lk.ijse.inventoryservice.controller;
 
+import lk.ijse.inventoryservice.dto.StockResponse;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -14,7 +15,7 @@ public class InventoryController {
     }
 
     @GetMapping("/stock")
-    public ResponseEntity<String> getStockData() {
-        return ResponseEntity.ok(500 + " items in stock");
+    public ResponseEntity<StockResponse> getStockData() {
+        return ResponseEntity.ok(new StockResponse(50, true));
     }
 }
