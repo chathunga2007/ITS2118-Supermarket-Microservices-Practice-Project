@@ -12,4 +12,9 @@ public class InventoryController {
     public ResponseEntity<String> getStatus() {
         return ResponseEntity.ok("Inventory Service is running");
     }
+
+    @GetMapping("/stock")
+    public ResponseEntity<String> getStockData() {
+        return ResponseEntity.ok(500 + " items in stock");
+    }
 }
